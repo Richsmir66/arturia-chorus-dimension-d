@@ -69,3 +69,4 @@ The chorus rate is not tempo synced, so set the Rate control by ear or automate 
 Arturia and Chorus Dimension D are trademarks of Arturia. Roland and SDD-320 are trademarks of Roland Corporation. This page is an independent quick-start reference and is not affiliated with or endorsed by either company.
 
 <!-- m:98ad3e0941 -->
+
